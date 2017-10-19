@@ -3,7 +3,7 @@
 - make.sh => compile and execute JTrojan program
 - clear.sh => clear some temporary files into repositories
 
-- **Trojan**/
+- **Trojan**/<br>
 -- Connect/
 ---- Connection.java
 ---- Server.java
