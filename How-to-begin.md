@@ -2,7 +2,7 @@
 - To be on Linux, for example.
 - Compilation run and works in command-line so you only need to install JDK8.
 - Execute root make.sh script and wait... that's all.
-- If you want main class instanciations, open Trojan/Installer/Install.java file and hack it as you want.
+- If you want to see or edit main class instanciations, open Trojan/Installer/Install.java file and hack it as you want.
 
 
 > This is the current last JTrojan repository tree:
