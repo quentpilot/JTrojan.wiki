@@ -1,6 +1,5 @@
 > This is the current last JTrojan repository tree:
 
-`
 - make.sh => compile and execute JTrojan program
 - clear.sh => clear some temporary files into repositories
 
@@ -38,7 +37,6 @@
 ---- make.javadoc.sh
 ---- open.javadoc.sh
 ---- clear.javadoc.sh
-`
 
 > How to test
 - To be on Linux, for example.
