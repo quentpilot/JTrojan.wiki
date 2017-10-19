@@ -1,3 +1,10 @@
+> How to test
+- To be on Linux, for example.
+- Compilation run and works in command-line so you only need to install JDK8.
+- Execute root make.sh script and wait... that's all.
+- If you want main class instanciations, open Trojan/Installer/Install.java file and hack it as you want.
+
+
 > This is the current last JTrojan repository tree:
 
 - make.sh => compile and execute JTrojan program
@@ -37,9 +44,3 @@
 - ---- make.javadoc.sh
 - ---- open.javadoc.sh
 - ---- clear.javadoc.sh
-
-> How to test
-- To be on Linux, for example.
-- Compilation run and works in command-line so you only need to install JDK8.
-- Execute root make.sh script and wait... that's all.
-- If you want main class instanciations, open Trojan/Installer/Install.java file and hack it as you want.
